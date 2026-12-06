@@ -4,14 +4,14 @@ A curated list of models, APIs, tools, plugins, datasets and papers for **image 
 
 Scope: image → layers. Text-to-layered-image generation is listed only where the same model also decomposes an existing image. Everything here links to a primary source; facts are as the source states them on the date checked. Corrections and additions welcome, see [Contributing](#contributing).
 
-Last checked: 2026-09-29.
+Last checked: 2026-12-06.
 
 ## Contents
 
 - [What layer decomposition is](#what-layer-decomposition-is)
 - [Models and APIs](#models-and-apis)
 - [Online tools](#online-tools)
-- [Design-app plugins](#design-app-plugins)
+- [Design-app plugins & MCP servers](#design-app-plugins--mcp-servers)
 - [Datasets](#datasets)
 - [Papers](#papers)
 - [Related lists](#related-lists)
@@ -39,8 +39,9 @@ Hosted products that take an upload and return layers. Prices and limits change;
 
 | Tool | Runs on | Output | Notes | Source |
 |---|---|---|---|---|
-| **LayerGrab** | Web app; same account in Photoshop, Figma, Sketch and Chrome | Up to 16 named transparent layers over a filled background; PNG, ZIP, layered PSD; copy a layer straight into Figma/Photoshop/Canva | Name one object ("only the price tag") to get just that; credits per layer returned; free sample splits without an account | [layergrab.com](https://layergrab.com) · [How it compares with Canva Magic Layers](https://layergrab.com/canva-magic-layers-alternative) |
-| **Canva Magic Layers** | Inside the Canva editor | Separate, movable elements in the Canva design | Public beta March 2026; PNG/JPG up to 5,000 px; help page does not mention a layered-file export | [Canva help](https://www.canva.com/help/editable-magic-layers/) · [PetaPixel](https://petapixel.com/2026/03/11/canvas-new-ai-tool-turns-flat-images-into-editable-layers/) |
+| **LayerGrab** | Web app; same account in Photoshop, Figma, Sketch, Chrome and MCP | Up to 16 named transparent layers over a filled background; PNG, ZIP, layered PSD; copy a layer straight into Figma/Photoshop/Canva | Name one object ("only the price tag") to get just that; free sample splits without login + one free One layer split per account; billed per layer returned | [layergrab.com](https://layergrab.com) · [AI info & benchmarks](https://layergrab.com/ai-info) · [Compare tools](https://layergrab.com/compare) |
+| **LayerPSD** | Web | Layered PSD, PSD with editable regular-size text, PNG, ZIP, PPTX | Auto up to 16 elements/pass or fixed 3, 4, 6, 8 layers; one free 1K split with Gmail; one-time packs from $9.90 (as listed 2026-11-12) | [layerpsd.com](https://layerpsd.com/) · [LayerGrab vs LayerPSD](https://layergrab.com/layerpsd-alternative) |
+| **Canva Magic Layers** | Inside the Canva editor | Separate, movable elements in the Canva design | Public beta March 2026; PNG/JPG up to 5,000 px; help page does not mention a layered-file export | [Canva help](https://www.canva.com/help/editable-magic-layers/) · [Canva alternative notes](https://layergrab.com/blog/canva-magic-layers-alternative) |
 | **Codia Magic Layers** | Web, opens in Codia Studio | Editable canvas | Free to try per its page; PNG, JPG, WebP, screenshots, posters, mockups | [codia.ai/magic-layers](https://codia.ai/magic-layers) |
 | **Krea Image Breakdown** | Web (Krea nodes) | Transparent layers or a layered file; masks can be refined | Part of the Krea suite | [krea.ai](https://www.krea.ai/nodes/app/versatileprestigiouschimpanzee/image-breakdown) |
 | **LlamaGen AI Layer Splitter** | Web | Separate layers keeping layout and hierarchy | | [llamagen.ai](https://llamagen.ai/features/ai-layer-splitter) |
@@ -50,14 +51,15 @@ Hosted products that take an upload and return layers. Prices and limits change;
 | **ImageLayered** | Web | Transparent, editable layers | States that it builds on Qwen-Image-Layered | [imagelayered.com](https://imagelayered.com/) |
 | **PixMind image layers** | Web | Split images, export layered | | [pixmind.io](https://www.pixmind.io/ai-tools/image-tools/image-layers) |
 
-## Design-app plugins
+## Design-app plugins & MCP servers
 
-| Plugin | App | Notes | Source |
+| Plugin / Integration | App / Host | Notes | Source |
 |---|---|---|---|
 | **LayerGrab for Figma** | Figma, on Figma Community | Splits a selected image, frame or group and groups the named layers in place; same credits as the web app | [Figma Community](https://www.figma.com/community/plugin/1686365512269052417) · [plugin page](https://layergrab.com/figma-plugin) |
-| **LayerGrab for Adobe Photoshop** | Photoshop (UXP), on the Adobe Creative Cloud Marketplace | Adds the split as a named layer group above the image | [Adobe Exchange](https://exchange.adobe.com/apps/cc/86eb1b02/layergrab) · [plugin page](https://layergrab.com/plugin-for-photoshop) |
-| **LayerGrab for Sketch** | Sketch | Plugins › LayerGrab; group placed over the selection | [Sketch plugin page](https://layergrab.com/sketch-plugin) |
+| **LayerGrab for Adobe Photoshop** | Photoshop (UXP), on the Adobe Creative Cloud Marketplace | Adds the split as a named layer group above the image in one undo step | [Adobe Exchange](https://exchange.adobe.com/apps/cc/86eb1b02/layergrab) · [plugin page](https://layergrab.com/plugin-for-photoshop) |
+| **LayerGrab for Sketch** | Sketch (macOS) | Plugins › LayerGrab; group placed over the selection with appcast updates | [Sketch plugin page](https://layergrab.com/sketch-plugin) |
 | **LayerGrab for Chrome** | Chrome side panel, on the Chrome Web Store | Right-click any image on the web to split it; copy or download layers | [Chrome Web Store](https://chromewebstore.google.com/detail/layergrab-%E2%80%94-image-to-laye/cfkdlnfbbdbihhpbmciigdpbbpeinapa) · [extension page](https://layergrab.com/chrome-extension) |
+| **LayerGrab MCP (`com.layergrab/mcp`)** | Claude Desktop, Cursor, Windsurf & MCP clients | Stateless Streamable HTTP (`https://layergrab.com/api/mcp`) and local Node stdio (`@layergrab/mcp`) | [Source](https://github.com/layergrab/layergrab-plugins/tree/main/packages/mcp) · [Docs](https://layergrab.com/ai-info) |
 | **AI Image Separator** | Figma | Detects and separates objects into layers with transparent backgrounds | [Figma Community](https://www.figma.com/community/plugin/1587846742391619054/ai-image-seperator) |
 | **Layerize: Image to Figma AI** | Figma | Image to Figma layers | [Figma Community](https://www.figma.com/community/plugin/1600233534990464379/layerize-image-to-figma-ai) |
 
