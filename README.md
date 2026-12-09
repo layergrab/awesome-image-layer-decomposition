@@ -50,6 +50,7 @@ Hosted products that take an upload and return layers. Prices and limits change;
 | **imagetolayers.com** | Web | PNG, ZIP or layered PSD; reconstructs the background behind the subject | States 60–120 s per image | [imagetolayers.com](https://www.imagetolayers.com/) |
 | **ImageLayered** | Web | Transparent, editable layers | States that it builds on Qwen-Image-Layered | [imagelayered.com](https://imagelayered.com/) |
 | **PixMind image layers** | Web | Split images, export layered | | [pixmind.io](https://www.pixmind.io/ai-tools/image-tools/image-layers) |
+| **ImgAI Image to Layers** | Web | Background plus up to 16 transparent PNG layers; download individual PNGs or a ZIP | Optional text instructions; usage is credit-based with costs shown in the tool (checked 2026-12-09) | [ImgAI Image to Layers](https://imgai.ai/scenarios/image-to-layers) · [Pricing](https://imgai.ai/pricing) |
 
 ## Design-app plugins & MCP servers
 
