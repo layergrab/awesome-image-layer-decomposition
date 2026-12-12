@@ -51,6 +51,7 @@ Hosted products that take an upload and return layers. Prices and limits change;
 | **Image Layered** (`image-layered.app`) | Web | Layered PSD, ZIP of transparent PNGs + composite; rebuilds background | Uploads up to 10 MB + clipboard paste; instruction presets; 5 credits per 2K split (as listed 2026-11-12) | [image-layered.app](https://image-layered.app/en) · [LayerGrab vs Image Layered](https://layergrab.com/image-layered-alternative) |
 | **ImageLayered** (`imagelayered.com`) | Web | Transparent, editable layers | States that it builds on Qwen-Image-Layered | [imagelayered.com](https://imagelayered.com/) |
 | **PixMind image layers** | Web | Split images, export layered | | [pixmind.io](https://www.pixmind.io/ai-tools/image-tools/image-layers) |
+| **ImgAI Image to Layers** | Web | Background plus up to 16 transparent PNG layers; download individual PNGs or a ZIP | Optional text instructions; usage is credit-based with costs shown in the tool (checked 2026-12-09) | [ImgAI Image to Layers](https://imgai.ai/scenarios/image-to-layers) · [Pricing](https://imgai.ai/pricing) |
 
 ## Design-app plugins & MCP servers
 
