@@ -4,7 +4,7 @@ A curated list of models, APIs, tools, plugins, datasets and papers for **image 
 
 Scope: image → layers. Text-to-layered-image generation is listed only where the same model also decomposes an existing image. Everything here links to a primary source; facts are as the source states them on the date checked. Corrections and additions welcome, see [Contributing](#contributing).
 
-Last checked: 2026-12-11.
+Last checked: 2026-12-12.
 
 ## Contents
 
@@ -39,7 +39,7 @@ Hosted products that take an upload and return layers. Prices and limits change;
 
 | Tool | Runs on | Output | Notes | Source |
 |---|---|---|---|---|
-| **LayerGrab** | Web app; same account in Photoshop, Figma, Sketch, Chrome and MCP | Up to 16 named transparent layers over a filled background; PNG, ZIP, layered PSD; copy a layer straight into Figma/Photoshop/Canva | Name one object ("only the price tag") to get just that; free sample splits without login + one free One layer split per account; billed per layer returned | [layergrab.com](https://layergrab.com) · [AI info & benchmarks](https://layergrab.com/ai-info) · [Compare tools](https://layergrab.com/compare) · [Layers for animators](https://layergrab.com/layers-for-animators) |
+| **LayerGrab** | Web app; same account in Photoshop, Figma, Sketch, Chrome and MCP | Up to 16 named transparent layers over a filled background; PNG, ZIP, layered PSD; copy a layer straight into Figma/Photoshop/Canva | Name one object ("only the price tag") to get just that; free sample splits without login + one free One layer split per account; billed per layer returned | [layergrab.com](https://layergrab.com) · [Extract layers](https://layergrab.com/extract-layers-from-image) · [Separate one object](https://layergrab.com/separate-object-into-layer) · [Image to PSD](https://layergrab.com/image-to-psd) · [AI info & benchmarks](https://layergrab.com/ai-info) · [Compare tools](https://layergrab.com/compare) · [Layers for animators](https://layergrab.com/layers-for-animators) |
 | **LayerPSD** | Web | Layered PSD, PSD with editable regular-size text, PNG, ZIP, PPTX | Auto up to 16 elements/pass or fixed 3, 4, 6, 8 layers; one free 1K split with Gmail; one-time packs from $9.90 (as listed 2026-11-12) | [layerpsd.com](https://layerpsd.com/) · [LayerGrab vs LayerPSD](https://layergrab.com/layerpsd-alternative) |
 | **Canva Magic Layers** | Inside the Canva editor | Separate, movable elements in the Canva design | Public beta March 2026; PNG/JPG up to 5,000 px; help page does not mention a layered-file export | [Canva help](https://www.canva.com/help/editable-magic-layers/) · [Canva alternative notes](https://layergrab.com/blog/canva-magic-layers-alternative) |
 | **Codia Magic Layers** | Web, opens in Codia Studio | Editable canvas | Free to try per its page; PNG, JPG, WebP, screenshots, posters, mockups | [codia.ai/magic-layers](https://codia.ai/magic-layers) |
@@ -60,7 +60,7 @@ Hosted products that take an upload and return layers. Prices and limits change;
 | **LayerGrab for Adobe Photoshop** | Photoshop (UXP), on the Adobe Creative Cloud Marketplace | Adds the split as a named layer group above the image in one undo step | [Adobe Exchange](https://exchange.adobe.com/apps/cc/86eb1b02/layergrab) · [plugin page](https://layergrab.com/plugin-for-photoshop) |
 | **LayerGrab for Sketch** | Sketch (macOS) | Plugins › LayerGrab; group placed over the selection with appcast updates | [Sketch plugin page](https://layergrab.com/sketch-plugin) |
 | **LayerGrab for Chrome** | Chrome side panel, on the Chrome Web Store | Right-click any image on the web to split it; copy or download layers | [Chrome Web Store](https://chromewebstore.google.com/detail/layergrab-%E2%80%94-image-to-laye/cfkdlnfbbdbihhpbmciigdpbbpeinapa) · [extension page](https://layergrab.com/chrome-extension) |
-| **LayerGrab MCP (`com.layergrab/mcp`)** | Claude Desktop, Cursor, Windsurf & MCP clients | Stateless Streamable HTTP (`https://layergrab.com/api/mcp`) and local Node stdio (`npx -y layergrab-mcp`) | [GitHub](https://github.com/layergrab/layergrab-mcp) · [npm](https://www.npmjs.com/package/layergrab-mcp) · [Glama](https://glama.ai/mcp/connectors/com.layergrab/mcp) · [Docs](https://layergrab.com/ai-info) |
+| **LayerGrab MCP (`com.layergrab/mcp`)** | Claude Desktop, Cursor, Windsurf & MCP clients | Stateless Streamable HTTP (`https://layergrab.com/api/mcp`) and local Node stdio (`npx -y layergrab-mcp`) | [GitHub](https://github.com/layergrab/layergrab-plugins/tree/main/packages/mcp) · [npm](https://www.npmjs.com/package/layergrab-mcp) · [Glama](https://glama.ai/mcp/connectors/com.layergrab/mcp) · [Docs](https://layergrab.com/ai-info) |
 | **AI Image Separator** | Figma | Detects and separates objects into layers with transparent backgrounds | [Figma Community](https://www.figma.com/community/plugin/1587846742391619054/ai-image-seperator) |
 | **Layerize: Image to Figma AI** | Figma | Image to Figma layers | [Figma Community](https://www.figma.com/community/plugin/1600233534990464379/layerize-image-to-figma-ai) |
 
