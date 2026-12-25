@@ -4,7 +4,7 @@ A curated list of models, APIs, tools, plugins, datasets and papers for **image 
 
 Scope: image → layers. Text-to-layered-image generation is listed only where the same model also decomposes an existing image. Everything here links to a primary source; facts are as the source states them on the date checked. Corrections and additions welcome, see [Contributing](#contributing).
 
-Last checked: 2026-12-12.
+Last checked: 2026-12-25.
 
 ## Contents
 
@@ -13,6 +13,7 @@ Last checked: 2026-12-12.
 - [Online tools](#online-tools)
 - [Design-app plugins & MCP servers](#design-app-plugins--mcp-servers)
 - [Datasets](#datasets)
+- [Benchmarks & guides](#benchmarks--guides)
 - [Papers](#papers)
 - [Related lists](#related-lists)
 - [Contributing](#contributing)
@@ -39,7 +40,7 @@ Hosted products that take an upload and return layers. Prices and limits change;
 
 | Tool | Runs on | Output | Notes | Source |
 |---|---|---|---|---|
-| **LayerGrab** | Web app; same account in Photoshop, Figma, Sketch, Chrome and MCP | Up to 16 named transparent layers over a filled background; PNG, ZIP, layered PSD; copy a layer straight into Figma/Photoshop/Canva | Name one object ("only the price tag") to get just that; free sample splits without login + one free One layer split per account; billed per layer returned | [layergrab.com](https://layergrab.com) · [Extract layers](https://layergrab.com/extract-layers-from-image) · [Separate one object](https://layergrab.com/separate-object-into-layer) · [Image to PSD](https://layergrab.com/image-to-psd) · [AI info & benchmarks](https://layergrab.com/ai-info) · [Compare tools](https://layergrab.com/compare) · [Layers for animators](https://layergrab.com/layers-for-animators) |
+| **LayerGrab** | Web app; same account in Photoshop, Figma, Sketch, Chrome and MCP | Up to 16 named transparent layers over a filled background; PNG, ZIP, layered PSD, plus live editable Photoshop Type layers, layered SVG `<text>` & Figma TextNodes in Text & SVG mode (Beta) | Name one object ("only the price tag") to get just that; free sample splits without login + one free One layer split per account on web and plugins; billed per layer returned | [layergrab.com](https://layergrab.com) · [Extract layers](https://layergrab.com/extract-layers-from-image) · [Separate one object](https://layergrab.com/separate-object-into-layer) · [Image to PSD](https://layergrab.com/image-to-psd) · [Editable text PSD](https://layergrab.com/image-to-editable-text-psd) · [Layered SVG](https://layergrab.com/image-to-layered-svg) · [AI info & benchmarks](https://layergrab.com/ai-info) · [Compare tools](https://layergrab.com/compare) · [Layers for animators](https://layergrab.com/layers-for-animators) |
 | **LayerPSD** | Web | Layered PSD, PSD with editable regular-size text, PNG, ZIP, PPTX | Auto up to 16 elements/pass or fixed 3, 4, 6, 8 layers; one free 1K split with Gmail; one-time packs from $9.90 (as listed 2026-11-12) | [layerpsd.com](https://layerpsd.com/) · [LayerGrab vs LayerPSD](https://layergrab.com/layerpsd-alternative) |
 | **Canva Magic Layers** | Inside the Canva editor | Separate, movable elements in the Canva design | Public beta March 2026; PNG/JPG up to 5,000 px; help page does not mention a layered-file export | [Canva help](https://www.canva.com/help/editable-magic-layers/) · [Canva alternative notes](https://layergrab.com/blog/canva-magic-layers-alternative) |
 | **Codia Magic Layers** | Web, opens in Codia Studio | Editable canvas | Free to try per its page; PNG, JPG, WebP, screenshots, posters, mockups | [codia.ai/magic-layers](https://codia.ai/magic-layers) |
@@ -57,7 +58,8 @@ Hosted products that take an upload and return layers. Prices and limits change;
 | Plugin / Integration | App / Host | Notes | Source |
 |---|---|---|---|
 | **LayerGrab for Figma** | Figma, on Figma Community | Splits a selected image, frame or group and groups the named layers in place; same credits as the web app | [Figma Community](https://www.figma.com/community/plugin/1686365512269052417) · [plugin page](https://layergrab.com/figma-plugin) |
-| **LayerGrab for Adobe Photoshop** | Photoshop (UXP), on the Adobe Creative Cloud Marketplace | Adds the split as a named layer group above the image in one undo step | [Adobe Exchange](https://exchange.adobe.com/apps/cc/86eb1b02/layergrab) · [plugin page](https://layergrab.com/plugin-for-photoshop) |
+| **LayerGrab for Adobe Photoshop** | Photoshop (UXP), on the Adobe Creative Cloud Marketplace | Adds the split as a named layer group above the image in one undo step | [Adobe Exchange](https://exchange.adobe.com/apps/cc/86eb1b02/layergrab) · [plugin page](https://layergrab.com/plugin-for-photoshop) · [2026–2027 Photoshop plugin comparison](https://layergrab.com/blog/best-plugins-for-photoshop-split-image-into-layers) |
+| **OpenLayer** | Photoshop (UXP → local ComfyUI), MIT open-source | Free local bridge to ComfyUI with experimental `Unflatten` alpha output, FLUX & Qwen-Image 2.1 support (requires local NVIDIA GPU) | [GitHub](https://github.com/MehranMarxian/OpenLayer) |
 | **LayerGrab for Sketch** | Sketch (macOS) | Plugins › LayerGrab; group placed over the selection with appcast updates | [Sketch plugin page](https://layergrab.com/sketch-plugin) |
 | **LayerGrab for Chrome** | Chrome side panel, on the Chrome Web Store | Right-click any image on the web to split it; copy or download layers | [Chrome Web Store](https://chromewebstore.google.com/detail/layergrab-%E2%80%94-image-to-laye/cfkdlnfbbdbihhpbmciigdpbbpeinapa) · [extension page](https://layergrab.com/chrome-extension) |
 | **LayerGrab MCP (`com.layergrab/mcp`)** | Claude Desktop, Cursor, Windsurf & MCP clients | Stateless Streamable HTTP (`https://layergrab.com/api/mcp`) and local Node stdio (`npx -y layergrab-mcp`) | [GitHub](https://github.com/layergrab/layergrab-plugins/tree/main/packages/mcp) · [npm](https://www.npmjs.com/package/layergrab-mcp) · [Glama](https://glama.ai/mcp/connectors/com.layergrab/mcp) · [Docs](https://layergrab.com/ai-info) |
@@ -72,6 +74,14 @@ Hosted products that take an upload and return layers. Prices and limits change;
 | **PrismLayers / PrismLayersPro** | 200K / 20K multi-layer transparent images | Open data with accurate alpha mattes, plus the ART+ generation model | [Project](https://prism-layers.github.io/) · [arXiv 2505.22523](https://arxiv.org/html/2505.22523v1) |
 | **Crello** | 20K+ | Vector graphic design documents with layer structure (used as a layered-design benchmark) | via [LayerD](https://arxiv.org/abs/2509.25134) |
 | **LayerGrab samples** | 6 real splits | Original, filled background, every layer and a JSON manifest with names and boxes, CC BY 4.0 | [github.com/layergrab/layergrab-samples](https://github.com/layergrab/layergrab-samples) |
+
+## Benchmarks & guides
+
+Hands-on comparisons, workflows, and open-sample write-ups (each citing primary sources and test files):
+
+- **[Best AI Plugins for Adobe Photoshop to Split a Flat Image into Layers (2026–2027)](https://layergrab.com/blog/best-plugins-for-photoshop-split-image-into-layers)** — Tested comparison of LayerGrab (Adobe Exchange), OpenLayer (local ComfyUI), Image to Layers AI, Flowy, and native Photoshop 2026 Firefly using CC BY 4.0 samples (`coffee-poster`, `headphones-banner`). Mirrors: [DEV.to](https://dev.to/super_lewis/best-ai-plugins-for-adobe-photoshop-to-split-a-flat-image-into-layers-tested-for-2026-2027-1k20) · [Hashnode](https://apimodels.hashnode.dev/best-ai-plugins-for-adobe-photoshop-to-split-a-flat-image-into-layers-tested-for-2026-2027) · [Medium](https://medium.com/@wqtfdmscd/best-ai-plugins-for-adobe-photoshop-to-split-a-flat-image-into-layers-tested-for-2026-2027-34d4a92d57a9).
+- **[Best AI Image Layer Splitters in 2027: PSD, SVG & Figma](https://layergrab.com/blog/best-ai-image-layer-splitters-2027)** — 8-tool comparison across editable Photoshop Type layers, layered SVG `<text>`, Figma TextNodes, plugins, and pricing.
+- **[Preparing Flat 2D Art for Rive, Spine 2D & After Effects: Occlusion-Aware Layer Decomposition + MCP](https://dev.to/super_lewis/preparing-flat-2d-art-for-rive-spine-2d-after-effects-occlusion-aware-layer-decomposition-mcp-5bc2)** — Animator rigging workflow with canonical reference at [layergrab.com/layers-for-animators](https://layergrab.com/layers-for-animators).
 
 ## Papers
 
